@@ -1,0 +1,98 @@
+body{
+    margin-top: 25px;
+    background-color:black;
+    color: red;
+    text-shadow: 5cap;
+    font-family: "Roboto Slab", serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+}
+
+.wikipedia{
+    
+    text-decoration: none;
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 30px;
+    text-transform: uppercase;
+}
+
+.song{
+    text-align: center;
+    
+}
+
+.dhoni{
+    font-family: "Edu VIC WA NT Beginner", cursive;
+}
+
+.class{
+    text-decoration: none;
+}
+
+.wikipedia:hover{
+    background-color: gray;
+    color: red;
+    padding: 20px 20px;
+    transition: .3s;
+}
+
+.container{
+    margin:25px auto;
+    width: 75%;
+    display: flex;
+    background-color: white;
+    padding-top: 0%;   
+}
+
+
+.picture{
+    width: 350px;
+    float: left;
+}
+  
+
+.text{
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.about{
+    align-items: center;
+    
+}
+
+.quote{
+    text-align: center;
+    padding-bottom: 0px;
+    margin: 0%;
+    padding-top: 40px;
+}
+
+.table, th, td {
+    border: 1px solid rgb(224, 222, 222);
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+
+
+.center{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.don{
+    text-shadow: 0rex;
+    text-align: center;
+    font-family: "Edu VIC WA NT Beginner", cursive;
+    color: rgb(2, 217, 255);
+    transition: .3s;
+    
+  
+}
+    
